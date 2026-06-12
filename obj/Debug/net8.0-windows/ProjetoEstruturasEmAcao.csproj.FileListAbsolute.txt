@@ -1,0 +1,16 @@
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.Form1.resources
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.csproj.GenerateResource.cache
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.AssemblyInfoInputs.cache
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.AssemblyInfo.cs
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.csproj.CoreCompileInputs.cache
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\bin\Debug\net8.0-windows\ProjetoEstruturasEmAcao.exe
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\bin\Debug\net8.0-windows\ProjetoEstruturasEmAcao.deps.json
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\bin\Debug\net8.0-windows\ProjetoEstruturasEmAcao.runtimeconfig.json
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\bin\Debug\net8.0-windows\ProjetoEstruturasEmAcao.dll
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\bin\Debug\net8.0-windows\ProjetoEstruturasEmAcao.pdb
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.dll
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\refint\ProjetoEstruturasEmAcao.dll
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.pdb
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ProjetoEstruturasEmAcao.genruntimeconfig.cache
+C:\Users\Acer\estruturas\ProjetoEstruturasEmAcao\obj\Debug\net8.0-windows\ref\ProjetoEstruturasEmAcao.dll
